@@ -40,8 +40,10 @@
     Kathaka: ['अध्याय', 'वल्ली', 'मन्त्र'], Prashna: ['प्रश्न', 'मन्त्र'], Mundaka: ['मुण्डक', 'खण्ड', 'मन्त्र'],
     Mandukya: ['प्रकरण', 'मन्त्र'], Aitareya: ['अध्याय', 'खण्ड', 'मन्त्र'], Chandogya: ['अध्याय', 'खण्ड', 'मन्त्र'],
     Kaivalya: ['अध्याय', 'मन्त्र'],   // refs 1.N like Isha (the print has no division)
+    Mahanarayana: ['अनुवाक', 'मन्त्र'],   // refs anuvāka.block (ĀSS 36 Drāviḍa 64 anuvākas; blocks numbered by us)
     Taitiriya: ['वल्ली', 'अनुवाक', 'मन्त्र'], Brha: ['अध्याय', 'ब्राह्मण', 'मन्त्र'], BS: ['अध्याय', 'पाद', 'सूत्र'],
     VC: ['श्लोक'], PD: ['अध्याय', 'श्लोक'], AB: ['श्लोक'], UPS: ['श्लोक'], SAD: ['श्लोक'], Vicharasagara: ['तरङ्ग', 'आवर्त'],
+    ABD: ['अध्याय', 'श्लोक'],   // Advaita Bodha Dīpikā (English): chapter · printed verse number (the Introductory's 1–6 run on into ch. I)
   };
   const FALLBACK = ['भाग', 'उप', 'क्रम', 'मन्त्र'];
 
@@ -63,6 +65,7 @@
     Brha: { out: 'brha', full: 'बृहदारण्यकोपनिषत्', abbr: 'बृ.उ.' },
     Shveta: { out: 'shveta', full: 'श्वेताश्वतरोपनिषत्', abbr: 'श्वे.उ.' },
     Kaivalya: { out: 'kaivalya', full: 'कैवल्योपनिषत्', abbr: 'कै.उ.' },
+    Mahanarayana: { out: 'mahanarayana', full: 'महानारायणोपनिषत्', abbr: 'म.ना.उ.' },
     Gita: { out: 'gita', full: 'भगवद्गीता', abbr: 'गी.' },
     BS: { out: 'bs', full: 'ब्रह्मसूत्राणि', abbr: 'ब्र.सू.' },
     VC: { out: 'vc', full: 'विवेकचूडामणिः', abbr: 'वि.चू.' },
@@ -80,6 +83,7 @@
     RPV: { out: 'rpv', full: 'श्रीरमणपरविद्योपनिषत्', abbr: 'र.प.उ.' },
     DKO: { out: 'dko', full: 'देवीकालोत्तरम्', abbr: 'दे.का.' },
     ASK: { out: 'ask', full: 'आत्मसाक्षात्कारप्रकरणम्', abbr: 'आ.सा.प्र.' },
+    ABD: { out: 'abd', full: 'अद्वैतबोधदीपिका', abbr: 'अ.बो.दी.' },
     Vicharasagara: { out: 'vicharasagara', full: 'विचारसागरः', abbr: 'वि.सा.' },
     PrapanchaMithyatva: { out: 'prapancha-mithyatva', full: 'ब्रह्मसूत्रे प्रपञ्चमिथ्यात्वम्', abbr: 'प्र.मि.' },   // monograph (no locator)
     VRK: { out: 'vrk-gita-upanishads', full: 'गीता उपनिषदश्च', abbr: 'गी.उ.' },                                      // monograph (no locator)

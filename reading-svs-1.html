@@ -118,7 +118,7 @@ body:not(.anvaya-on) .anvaya-layer{display:none}#tip .kvh,.gtip .kvh{cursor:poin
 .secband .st-en{color:var(--muted);font-size:12.5px;font-weight:400}
 .spk{font-family:"Noto Serif Devanagari",serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;margin:4px 0 0;letter-spacing:.02em}
 .spk::after{content:" —"}
-body.mode-sandhi .vpada .spk{display:none}</style><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><style id="vv-profile">html.vv-public .vv-anuvada,html.vv-public .vv-anuvada-ctl{display:none!important}</style><script>window.VV_PROFILE={"name":"public","hide":["anuvada"],"omit":["nibandha","corpus-chat","vedic-search","scratchpad","vichara-index","experimental"],"toolsOnly":["tool-vrtti.html","tool-translit.html"]};</script></head><body class="mode-sandhi view-mula"><div class="wrap">
+body.mode-sandhi .vpada .spk{display:none}</style><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><style id="vv-profile">html.vv-public .vv-anuvada,html.vv-public .vv-anuvada-ctl{display:none!important}</style><script>window.VV_PROFILE={"name":"public","hide":["anuvada"],"omit":["academy-only","nibandha","corpus-chat","vedic-search","scratchpad","vichara-index","experimental"],"toolsOnly":["tool-vrtti.html","tool-translit.html"]};</script></head><body class="mode-sandhi view-mula"><div class="wrap">
 <div class="topbar"><a href="index.html" style="color:var(--brand);font-weight:800;font-size:15px;text-decoration:none;font-family:'Noto Serif Devanagari',serif" data-vv-brand data-short="अध्य·सहकारी" title="अध्ययन-सहकारी — Home" aria-label="अध्ययन-सहकारी — Home">अध्ययन-सहकारी</a><a href="reading-svs.html" style="color:var(--muted);font-size:13px;text-decoration:none">← back</a><div class="grow"><button id="tog">◐ theme</button></div></div>
 <h1>सर्ववेदान्तसिद्धान्तसारसङ्ग्रहः (Sarvavedāntasiddhāntasārasaṅgraha) · श्लोकाः १–२९६ · साधनचतुष्टयम्</h1><p class="sub">word analysis from Sri Tamal Maharaj’s Śaṅkara reader (RKMVERI)</p>
 
@@ -185,8 +185,10 @@ body.mode-sandhi .vpada .spk{display:none}</style><link rel="icon" type="image/p
     Kathaka: ['अध्याय', 'वल्ली', 'मन्त्र'], Prashna: ['प्रश्न', 'मन्त्र'], Mundaka: ['मुण्डक', 'खण्ड', 'मन्त्र'],
     Mandukya: ['प्रकरण', 'मन्त्र'], Aitareya: ['अध्याय', 'खण्ड', 'मन्त्र'], Chandogya: ['अध्याय', 'खण्ड', 'मन्त्र'],
     Kaivalya: ['अध्याय', 'मन्त्र'],   // refs 1.N like Isha (the print has no division)
+    Mahanarayana: ['अनुवाक', 'मन्त्र'],   // refs anuvāka.block (ĀSS 36 Drāviḍa 64 anuvākas; blocks numbered by us)
     Taitiriya: ['वल्ली', 'अनुवाक', 'मन्त्र'], Brha: ['अध्याय', 'ब्राह्मण', 'मन्त्र'], BS: ['अध्याय', 'पाद', 'सूत्र'],
     VC: ['श्लोक'], PD: ['अध्याय', 'श्लोक'], AB: ['श्लोक'], UPS: ['श्लोक'], SAD: ['श्लोक'], Vicharasagara: ['तरङ्ग', 'आवर्त'],
+    ABD: ['अध्याय', 'श्लोक'],   // Advaita Bodha Dīpikā (English): chapter · printed verse number (the Introductory's 1–6 run on into ch. I)
   };
   const FALLBACK = ['भाग', 'उप', 'क्रम', 'मन्त्र'];
 
@@ -208,6 +210,7 @@ body.mode-sandhi .vpada .spk{display:none}</style><link rel="icon" type="image/p
     Brha: { out: 'brha', full: 'बृहदारण्यकोपनिषत्', abbr: 'बृ.उ.' },
     Shveta: { out: 'shveta', full: 'श्वेताश्वतरोपनिषत्', abbr: 'श्वे.उ.' },
     Kaivalya: { out: 'kaivalya', full: 'कैवल्योपनिषत्', abbr: 'कै.उ.' },
+    Mahanarayana: { out: 'mahanarayana', full: 'महानारायणोपनिषत्', abbr: 'म.ना.उ.' },
     Gita: { out: 'gita', full: 'भगवद्गीता', abbr: 'गी.' },
     BS: { out: 'bs', full: 'ब्रह्मसूत्राणि', abbr: 'ब्र.सू.' },
     VC: { out: 'vc', full: 'विवेकचूडामणिः', abbr: 'वि.चू.' },
@@ -225,6 +228,7 @@ body.mode-sandhi .vpada .spk{display:none}</style><link rel="icon" type="image/p
     RPV: { out: 'rpv', full: 'श्रीरमणपरविद्योपनिषत्', abbr: 'र.प.उ.' },
     DKO: { out: 'dko', full: 'देवीकालोत्तरम्', abbr: 'दे.का.' },
     ASK: { out: 'ask', full: 'आत्मसाक्षात्कारप्रकरणम्', abbr: 'आ.सा.प्र.' },
+    ABD: { out: 'abd', full: 'अद्वैतबोधदीपिका', abbr: 'अ.बो.दी.' },
     Vicharasagara: { out: 'vicharasagara', full: 'विचारसागरः', abbr: 'वि.सा.' },
     PrapanchaMithyatva: { out: 'prapancha-mithyatva', full: 'ब्रह्मसूत्रे प्रपञ्चमिथ्यात्वम्', abbr: 'प्र.मि.' },   // monograph (no locator)
     VRK: { out: 'vrk-gita-upanishads', full: 'गीता उपनिषदश्च', abbr: 'गी.उ.' },                                      // monograph (no locator)
